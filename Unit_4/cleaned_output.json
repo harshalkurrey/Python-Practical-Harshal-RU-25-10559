@@ -1,0 +1,119 @@
+{
+    "metadata": {
+        "generated_at": "2026-12-17 15:28:33",
+        "source_file": "records.csv",
+        "filter_rule": "Score >= 75.0",
+        "total_input_records": 14,
+        "filtered_record_count": 10
+    },
+    "overall_statistics": {
+        "count": 14,
+        "mean": 81.54,
+        "min": 64.5,
+        "max": 95.0
+    },
+    "filtered_statistics": {
+        "count": 10,
+        "mean": 86.2,
+        "min": 76.5,
+        "max": 95.0
+    },
+    "branch_statistics": {
+        "AIML": {
+            "count": 3,
+            "mean": 85.17,
+            "min": 72.0,
+            "max": 95.0
+        },
+        "CSE": {
+            "count": 4,
+            "mean": 83.0,
+            "min": 64.5,
+            "max": 92.5
+        },
+        "ECE": {
+            "count": 4,
+            "mean": 75.62,
+            "min": 69.0,
+            "max": 81.0
+        },
+        "IT": {
+            "count": 3,
+            "mean": 83.83,
+            "min": 76.5,
+            "max": 89.0
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": "S005",
+            "Name": "Ananya Iyer",
+            "Branch": "AIML",
+            "Score": 95.0,
+            "Status": "Honors"
+        },
+        {
+            "ID": "S001",
+            "Name": "Harshal",
+            "Branch": "CSE",
+            "Score": 92.5,
+            "Status": "Honors"
+        },
+        {
+            "ID": "S013",
+            "Name": "Tanvi Sharma",
+            "Branch": "CSE",
+            "Score": 91.0,
+            "Status": "Honors"
+        },
+        {
+            "ID": "S009",
+            "Name": "Meera Pillai",
+            "Branch": "IT",
+            "Score": 89.0,
+            "Status": "Honors"
+        },
+        {
+            "ID": "S003",
+            "Name": "Diya Nair",
+            "Branch": "AIML",
+            "Score": 88.5,
+            "Status": "Honors"
+        },
+        {
+            "ID": "S012",
+            "Name": "Siddharth Roy",
+            "Branch": "IT",
+            "Score": 86.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S002",
+            "Name": "Aarav Mehta",
+            "Branch": "CSE",
+            "Score": 84.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S007",
+            "Name": "Sneha Joshi",
+            "Branch": "ECE",
+            "Score": 81.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S011",
+            "Name": "Priya Deshmukh",
+            "Branch": "ECE",
+            "Score": 78.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S006",
+            "Name": "Kabir Verma",
+            "Branch": "IT",
+            "Score": 76.5,
+            "Status": "Active"
+        }
+    ]
+}

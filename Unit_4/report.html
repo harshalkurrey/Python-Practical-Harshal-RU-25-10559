@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Structured Data ETL Report - Harshal (RU-25-10559)</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --border: #dfe5ef;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --honors-bg: #dcfce7;
+      --honors-fg: #166534;
+      --active-bg: #dbeafe;
+      --active-fg: #1e40af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      color: #0f172a;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+    .card-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .card-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 22px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.15rem;
+      color: #0f172a;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 600;
+      color: #334155;
+    }
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .badge-honors { background: var(--honors-bg); color: var(--honors-fg); }
+    .badge-active { background: var(--active-bg); color: var(--active-fg); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Structured Data ETL Pipeline Report</h1>
+      <p class="subtitle">
+        Student: Harshal (RU-25-10559) &bull; Filter: Score &gt;= 75.0
+        &bull; Generated: 2026-12-17 15:28:33
+      </p>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <div class="card-label">Total Records</div>
+        <div class="card-value">14</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Qualified (&ge; 75)</div>
+        <div class="card-value">10</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Overall Mean</div>
+        <div class="card-value">81.54</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Score Range</div>
+        <div class="card-value">64.5 &ndash; 95.0</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Branch-Wise Summary Statistics (All Input Records)</h2>
+      <table>
+        <thead>
+          <tr><th>Branch</th><th>Count</th><th>Mean Score</th><th>Min Score</th><th>Max Score</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>AIML</td><td>3</td><td>85.17</td><td>72.00</td><td>95.00</td></tr>
+<tr><td>CSE</td><td>4</td><td>83.00</td><td>64.50</td><td>92.50</td></tr>
+<tr><td>ECE</td><td>4</td><td>75.62</td><td>69.00</td><td>81.00</td></tr>
+<tr><td>IT</td><td>3</td><td>83.83</td><td>76.50</td><td>89.00</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>Cleaned &amp; Filtered Records (Score &gt;= 75.0)</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>S005</td><td>Ananya Iyer</td><td>AIML</td><td><strong>95.00</strong></td><td><span class='badge badge-honors'>Honors</span></td></tr>
+<tr><td>S001</td><td>Harshal</td><td>CSE</td><td><strong>92.50</strong></td><td><span class='badge badge-honors'>Honors</span></td></tr>
+<tr><td>S013</td><td>Tanvi Sharma</td><td>CSE</td><td><strong>91.00</strong></td><td><span class='badge badge-honors'>Honors</span></td></tr>
+<tr><td>S009</td><td>Meera Pillai</td><td>IT</td><td><strong>89.00</strong></td><td><span class='badge badge-honors'>Honors</span></td></tr>
+<tr><td>S003</td><td>Diya Nair</td><td>AIML</td><td><strong>88.50</strong></td><td><span class='badge badge-honors'>Honors</span></td></tr>
+<tr><td>S012</td><td>Siddharth Roy</td><td>IT</td><td><strong>86.00</strong></td><td><span class='badge badge-active'>Active</span></td></tr>
+<tr><td>S002</td><td>Aarav Mehta</td><td>CSE</td><td><strong>84.00</strong></td><td><span class='badge badge-active'>Active</span></td></tr>
+<tr><td>S007</td><td>Sneha Joshi</td><td>ECE</td><td><strong>81.00</strong></td><td><span class='badge badge-active'>Active</span></td></tr>
+<tr><td>S011</td><td>Priya Deshmukh</td><td>ECE</td><td><strong>78.50</strong></td><td><span class='badge badge-active'>Active</span></td></tr>
+<tr><td>S006</td><td>Kabir Verma</td><td>IT</td><td><strong>76.50</strong></td><td><span class='badge badge-active'>Active</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>Generated by Python Unit 4 Q4.2 ETL Pipeline</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ETLPipelineReport>
+  <Metadata>
+    <generated_at>2026-12-17 15:28:33</generated_at>
+    <source_file>records.csv</source_file>
+    <filter_rule>Score &gt;= 75.0</filter_rule>
+    <total_input_records>14</total_input_records>
+    <filtered_record_count>10</filtered_record_count>
+  </Metadata>
+  <OverallStatistics>
+    <count>14</count>
+    <mean>81.54</mean>
+    <min>64.5</min>
+    <max>95.0</max>
+  </OverallStatistics>
+  <BranchStatistics>
+    <Branch name="AIML">
+      <count>3</count>
+      <mean>85.17</mean>
+      <min>72.0</min>
+      <max>95.0</max>
+    </Branch>
+    <Branch name="CSE">
+      <count>4</count>
+      <mean>83.0</mean>
+      <min>64.5</min>
+      <max>92.5</max>
+    </Branch>
+    <Branch name="ECE">
+      <count>4</count>
+      <mean>75.62</mean>
+      <min>69.0</min>
+      <max>81.0</max>
+    </Branch>
+    <Branch name="IT">
+      <count>3</count>
+      <mean>83.83</mean>
+      <min>76.5</min>
+      <max>89.0</max>
+    </Branch>
+  </BranchStatistics>
+  <FilteredRecords threshold="Score &gt;= 75.0">
+    <Record id="S005">
+      <Name>Ananya Iyer</Name>
+      <Branch>AIML</Branch>
+      <Score>95.0</Score>
+      <Status>Honors</Status>
+    </Record>
+    <Record id="S001">
+      <Name>Harshal</Name>
+      <Branch>CSE</Branch>
+      <Score>92.5</Score>
+      <Status>Honors</Status>
+    </Record>
+    <Record id="S013">
+      <Name>Tanvi Sharma</Name>
+      <Branch>CSE</Branch>
+      <Score>91.0</Score>
+      <Status>Honors</Status>
+    </Record>
+    <Record id="S009">
+      <Name>Meera Pillai</Name>
+      <Branch>IT</Branch>
+      <Score>89.0</Score>
+      <Status>Honors</Status>
+    </Record>
+    <Record id="S003">
+      <Name>Diya Nair</Name>
+      <Branch>AIML</Branch>
+      <Score>88.5</Score>
+      <Status>Honors</Status>
+    </Record>
+    <Record id="S012">
+      <Name>Siddharth Roy</Name>
+      <Branch>IT</Branch>
+      <Score>86.0</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S002">
+      <Name>Aarav Mehta</Name>
+      <Branch>CSE</Branch>
+      <Score>84.0</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S007">
+      <Name>Sneha Joshi</Name>
+      <Branch>ECE</Branch>
+      <Score>81.0</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S011">
+      <Name>Priya Deshmukh</Name>
+      <Branch>ECE</Branch>
+      <Score>78.5</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S006">
+      <Name>Kabir Verma</Name>
+      <Branch>IT</Branch>
+      <Score>76.5</Score>
+      <Status>Active</Status>
+    </Record>
+  </FilteredRecords>
+</ETLPipelineReport>

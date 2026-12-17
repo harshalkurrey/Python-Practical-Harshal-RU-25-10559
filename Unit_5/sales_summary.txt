@@ -1,0 +1,81 @@
+====================================================================================
+            UNIT 5 (Q 5.1) - END-TO-END SALES DATA CLEANING & AGGREGATION
+====================================================================================
+Raw Dataset Shape       : 18 rows x 7 columns
+Intentional Duplicates  : 2
+
+Missing Values (Raw Data):
+Order_ID      0
+Date          0
+Region        1
+Category      1
+Product       0
+Units_Sold    2
+Unit_Price    2
+
+After Deduplication     : 16 unique transactions
+
+Imputation Summary:
+  - Units_Sold  : filled 2 NaN(s) with median = 5.00
+  - Unit_Price  : filled 2 NaN(s) with median = 3,050.00
+  - Region      : filled 1 NaN(s) with mode   = 'North'
+  - Category    : filled 1 NaN(s) with mode   = 'Electronics'
+
+Cleaned Sales Table (Top 8 Rows):
+Order_ID       Date Region    Category         Product  Units_Sold  Unit_Price  Total_Sales  Net_Sales_Aligned
+ORD-1001 2026-01-05  North Electronics      Laptop Pro           2     58000.0     116000.0           114500.0
+ORD-1002 2026-01-08   West Accessories  Wireless Mouse           8       799.0       6392.0             6392.0
+ORD-1003 2026-01-12  South Electronics 27-inch Monitor           5     18500.0      92500.0            92000.0
+ORD-1004 2026-01-15   East   Furniture Ergonomic Chair           3     12500.0      37500.0            37500.0
+ORD-1005 2026-01-19  North  Stationery  Smart Notebook          15       450.0       6750.0             6750.0
+ORD-1006 2026-01-23   West Electronics      Tablet Air           4      3050.0      12200.0            12200.0
+ORD-1007 2026-02-02  South Accessories       USB-C Hub           6      1499.0       8994.0             8994.0
+ORD-1008 2026-02-06  North   Furniture   Standing Desk           2     24000.0      48000.0            47000.0
+
+Filtering with .loc (Total_Sales >= ₹15,000 in North/West):
+Order_ID Region    Category             Product  Total_Sales
+ORD-1001  North Electronics          Laptop Pro     116000.0
+ORD-1008  North   Furniture       Standing Desk      48000.0
+ORD-1009  North Electronics   Bluetooth Speaker      16000.0
+ORD-1011   West Electronics Mechanical Keyboard      15200.0
+
+Positional Slicing with .iloc (Top 5 Orders by Total_Sales):
+Order_ID Region    Category              Product  Total_Sales
+ORD-1001  North Electronics           Laptop Pro     116000.0
+ORD-1003  South Electronics      27-inch Monitor      92500.0
+ORD-1008  North   Furniture        Standing Desk      48000.0
+ORD-1004   East   Furniture      Ergonomic Chair      37500.0
+ORD-1012  South Electronics Noise-Cancel Headset      22500.0
+
+GroupBy Summary by Region (Total_Sales in ₹):
+             sum      mean  count
+Region                           
+North   201250.0  40250.00      5
+South   130194.0  32548.50      4
+East     71200.0  23733.33      3
+West     43542.0  10885.50      4
+
+GroupBy Summary by Category (Total_Sales in ₹):
+                  sum      mean  count
+Category                              
+Electronics  292700.0  41814.29      7
+Furniture     95250.0  31750.00      3
+Accessories   29886.0   9962.00      3
+Stationery    28350.0   9450.00      3
+
+Descriptive Statistics (.describe()):
+       Units_Sold  Unit_Price  Total_Sales  Net_Sales_Aligned
+count       16.00       16.00        16.00              16.00
+mean         5.62     9001.12     27886.62           27699.12
+std          3.28    14747.28     32150.81           31768.83
+min          2.00      450.00      6200.00            6200.00
+25%          3.75     1837.25      9561.00            9561.00
+50%          5.00     3050.00     15300.00           15300.00
+75%          6.25     8750.00     26250.00           26250.00
+max         15.00    58000.00    116000.00          114500.00
+
+====================================================================================
+Saved raw dataset     : raw_sales.csv
+Saved cleaned dataset : cleaned_sales.csv
+Saved text summary    : sales_summary.txt
+====================================================================================

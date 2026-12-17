@@ -1,0 +1,23 @@
+================================================================
+               SERVER LOG ANALYSIS REPORT (Q 4.1)
+================================================================
+Source Log File     : server.log
+Generated At        : 2026-12-17 15:28:32
+----------------------------------------------------------------
+FILE METRICS
+  Total Lines       : 28
+  Total Words       : 281
+  Total Characters  : 2239
+----------------------------------------------------------------
+SEVERITY BREAKDOWN
+  INFO              : 15
+  WARNING           : 8
+  ERROR             : 5
+----------------------------------------------------------------
+TOP 5 MOST FREQUENT MEANINGFUL WORDS
+  1. database           (7 occurrences)
+  2. service            (7 occurrences)
+  3. cache              (7 occurrences)
+  4. connection         (6 occurrences)
+  5. authentication     (5 occurrences)
+================================================================
